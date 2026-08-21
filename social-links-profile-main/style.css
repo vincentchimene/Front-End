@@ -1,3 +1,7 @@
+@import
+url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+
 body{
     background-color: hsl(0, 0%, 8%);
     margin: 0;
@@ -5,6 +9,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    font-size: ;
 
 }
 
@@ -16,51 +21,75 @@ body{
     border-radius: 10px;
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
     text-align: center;
+    align-items: center;
+    margin: 0 auto;
 }
 
 .profile-img {
-      width: 88px;       
-      height: 88px;  
-      border-radius: 50%;
-      display: block;      
-      margin: 0 auto;      
-  }
+    width: 88px;       
+    height: 88px;  
+    border-radius: 50%;
+    display: block;      
+    margin: 0 auto;      
+}
 
-    .profile-name {
-      color: hsl(0, 0%, 100%);
-      font-weight: 700;
-      font-size: 22px;
-  }
 
-  .profile-location {
-      color: hsl(83, 93%, 42%);
-      font-weight: 600;
-      font-size: 14px;
-  }
+.profile-name {
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    font-size: 22px;
+}
 
-  .profile-description {
-      color: hsl(0, 0%, 100%);
-      font-weight: 400;
-      font-size: 14px;
+
+.profile-location {
+    color: hsl(75, 94%, 57%);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.profile-description {
+    color: hsl(0, 0%, 100%);
+    font-weight: 400;
+    font-size: 14px;
       
-  }
-    .social-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.social-links a {
+    display: block;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px;
+    border-radius: 8px;
+    
   }
 
-    .social-links a {
-      display: block;
-      background-color: hsl(0, 0%, 20%);
-      color: hsl(0, 0%, 100%);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 12px;
-      border-radius: 8px;
+.social-links a:hover,
+.social-links a:focus {
+      background-color: hsl(75, 94%, 57%);
+      color: hsl(0, 0%, 8%);
+      cursor: pointer;
   }
+
+.social-links-container {
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* gap: 16px; */
+    /* margin-top: 20px; */
+}
+
+
 
 
 
